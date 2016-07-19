@@ -67,6 +67,7 @@ Chat
 Controllers 
 
 **_controllers_**
+=================
 
 LoginViewController
 
@@ -97,10 +98,12 @@ ParseHelper
 ParseLoginHelper
 
 **_Views_**
+===========
 
 postTableViewCell 
 
 **_Models_**
+============
 
 Post
 
