@@ -39,7 +39,7 @@ Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of d
 
 #### Screens
 
-1. Login - Links to Sign up and forgot password. 
+1. Login - Links to Sign up and Forgot Password. 
 2. Sign up. Returns to Login. 
 3. Forgot password. Returns to Login.
 4. Feeds - browse and like feed, tap to view Feed Details (5), bar button to Profile Index (6)
