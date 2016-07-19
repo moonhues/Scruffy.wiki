@@ -91,10 +91,10 @@ CRUD profile
 
 CRUD post
 
-Populate and display - profile, post, post info 
+Display profile, post, post info 
 
 #### Week 4  - ending 29 July 
-[goals for the week, should be finishing all core features]
+_refine and test_
 
 refine features
 
