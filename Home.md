@@ -52,8 +52,11 @@ d Logout
 
 #### External services
 Facebook SDK: Login and FB post 
+
 Google MAPS API - locating pets and events 
+
 Parse: storing info 
+
 Chat
 
 #### Views, View Controllers, and other Classes
@@ -67,24 +70,34 @@ Controllers
 
 #### Week 1 - ending 8 July
 _planing your app_
+
 Wireframe
+
 Interface builder
 
 #### Week 2 - ending 15 July
 _finishing a usable build_
+
 Datamodelling 
+
 Parse setup 
+
 Screen transitions 
 
 #### Week 3 - ending 22 July
 _link to backend_
+
 CRUD profile 
+
 CRUD post
+
 Populate and display - profile, post, post info 
 
 #### Week 4  - ending 29 July 
 [goals for the week, should be finishing all core features]
+
 refine features
+
 test, test, test
 
 [Back to top ^](#)
