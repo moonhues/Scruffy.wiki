@@ -68,19 +68,30 @@ Controllers
 
 _controllers_
 LoginViewController
+
 FeedsViewController
+
 PostDetailsViewController
+
 UserInfoViewController
+
 PostIndexViewController
+
 EditPostViewController
+
 CreatePostViewController 
+
 ImageCaptureViewController
+
 GetPetNameViewController
+
 GetPetDescViewControler
 
 _Helpers_
 ErrorHandling
+
 ParseHelper 
+
 ParseLoginHelper
 
 _Views_
