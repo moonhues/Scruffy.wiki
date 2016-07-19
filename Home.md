@@ -85,6 +85,9 @@ ParseLoginHelper
 _Views_
 postTableViewCell 
 
+_Models_
+Post
+
 ### MVP Milestones
 
 #### Week 1 - ending 8 July
