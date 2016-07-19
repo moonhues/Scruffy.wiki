@@ -43,8 +43,12 @@ Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of d
 2. Sign up 
 3. Forgot password 
 4. Feeds - browse and like posts
-5. Profile Index - links to: 6. Edit profile, 7.Edit/delete posts, 8. Create post, 9. Logout 
-10. Edit personal info
+5. Feed details
+6. Profile Index 
+7. Edit profile 
+8. Edit/delete posts
+9. Create post
+10. Logout 
 
 #### External services
 Facebook SDK: Login and FB post 
