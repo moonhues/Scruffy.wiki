@@ -23,7 +23,8 @@
 Discover all adoptable dogs under one app. 
 
 #### Audience
-Adopters, fosterers, sponsors, advocates, anyone who loves dogs or want to help. 
+* Adopters, fosterers, sponsors, advocates, anyone who loves dogs or want to help. 
+* Animal shelters, rescue organizations and pet owners looking for people to adopt, foster and/or sponsor their dogs.
 
 #### Experience
 
