@@ -39,16 +39,17 @@ Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of d
 
 #### Screens
 
-1. Login 
-2. Sign up 
-3. Forgot password 
-4. Feeds - browse and like posts
-5. Feed details
-6. Profile Index 
-7. Edit profile 
-8. Edit/delete posts
-9. Create post
-10. Logout 
+1. Login - Links to Sign up and forgot password. 
+2. Sign up. Returns to Login. 
+3. Forgot password. Returns to Login.
+4. Feeds - browse and like feed, tap to view Feed Details (5), bar button to Profile Index (6)
+5. Feed details. Returns to Feeds. 
+6. Profile Index - links to Edit Profile(7), Post Index (8), Create Post (10) and Logout (11). Returns to Feeds.
+7. Edit profile. Returns to Profile Index. 
+8. Post Index - Links to Edit/delete post. Returns to Profile Index.
+9. Edit/delete post. Returns to Post Index. 
+10. Create post - links to creation screens. Returns to Post Index. 
+11. Logout 
 
 #### External services
 Facebook SDK: Login and FB post 
