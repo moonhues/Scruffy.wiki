@@ -71,7 +71,7 @@ Controllers
 #### Week 1 - ending 8 July
 _planing your app_
 
-Wireframe
+Wireframes
 
 Interface builder
 
