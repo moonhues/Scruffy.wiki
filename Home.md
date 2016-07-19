@@ -66,7 +66,7 @@ Chat
 
 Controllers 
 
-_controllers_
+**_controllers_**
 
 LoginViewController
 
@@ -88,7 +88,7 @@ GetPetNameViewController
 
 GetPetDescViewControler
 
-_Helpers_
+**_Helpers_**
 
 ErrorHandling
 
@@ -96,24 +96,24 @@ ParseHelper
 
 ParseLoginHelper
 
-_Views_
+**_Views_**
 postTableViewCell 
 
-_Models_
+**_Models_**
 
 Post
 
 ### MVP Milestones
 
 #### Week 1 - ending 8 July
-_planing your app_
+**_planing your app_**
 
 Wireframes
 
 Interface builder
 
 #### Week 2 - ending 15 July
-_finishing a usable build_
+**_finishing a usable build_**
 
 Datamodelling 
 
@@ -122,7 +122,7 @@ Parse setup
 Screen transitions 
 
 #### Week 3 - ending 22 July
-_link to backend_
+**_link to backend_**
 
 CRUD profile 
 
@@ -131,7 +131,7 @@ CRUD post
 Display profile, post, post info 
 
 #### Week 4  - ending 29 July 
-_refine and test_
+**_test, refine, test_**
 
 test, test, test 
 
