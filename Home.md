@@ -20,16 +20,16 @@
 ### App Design
 
 #### Objective
-Scruffy makes it easy for people to discover and adopt a dog and gives every dog a fair chance of finding a home. 
+Discover all adoptable dogs under one app. 
 
 #### Audience
-Anyone who is interested in the welfare of animals. This includes potential adopters, fosterers,  sponsors and advocates. 
+Adopters, fosterers, sponsors, advocates, anyone who loves dogs or want to help. 
 
 #### Experience
 
 Angie needs to find a new home for her dog Coco. She opens up Scruffy, adds a picture, a description of her dog and her contact details. She then publishes the post and shares it on her social media. 
 
-Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of dogs up for adoption. He spots Coco and taps on Coco’s image to find out more. He is interested to meet Coco and contacts Angie to arrange a visit. 
+Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of dogs available for adoption. He spots Coco and taps on Coco’s image to find out more. He is interested to meet Coco and contacts Angie to arrange a visit. 
 
 [Back to top ^](#)
 
@@ -37,19 +37,18 @@ Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of d
 
 ### Technical
 
-#### Screen
+#### Screens
 
-Login 
-Sign up 
-Forgot password 
-Feeds - browse and like posts
-Profile index - links to 
-Edit profile 
-Edit personal info
-List Posts 
-Edit/delete posts
-Create post 
-
+1. Login 
+2. Sign up 
+3. Forgot password 
+4. Feeds - browse and like posts
+5. Profile Index - links to:
+a Edit profile 
+b Edit/delete posts
+c Create post
+d Logout 
+5 Edit personal info
 
 #### External services
 Facebook SDK: Login and FB post 
@@ -57,12 +56,12 @@ Google MAPS API - locating pets and events
 Parse: storing info 
 Chat
 
-
 #### Views, View Controllers, and other Classes
 
 [Back to top ^](#)
 
----
+Controllers 
+
 
 ### MVP Milestones
 
@@ -75,11 +74,13 @@ Interface builder
 _finishing a usable build_
 Datamodelling 
 Parse setup 
-Populate and display - profile, post, post info 
+Screen transitions 
 
 #### Week 3 - ending 22 July
+_link to backend_
 CRUD profile 
 CRUD post
+Populate and display - profile, post, post info 
 
 #### Week 4  - ending 29 July 
 [goals for the week, should be finishing all core features]
