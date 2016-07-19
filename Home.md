@@ -67,6 +67,7 @@ Chat
 Controllers 
 
 _controllers_
+
 LoginViewController
 
 FeedsViewController
@@ -88,6 +89,7 @@ GetPetNameViewController
 GetPetDescViewControler
 
 _Helpers_
+
 ErrorHandling
 
 ParseHelper 
@@ -98,6 +100,7 @@ _Views_
 postTableViewCell 
 
 _Models_
+
 Post
 
 ### MVP Milestones
