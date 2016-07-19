@@ -55,8 +55,7 @@ Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of d
 * Facebook SDK: Login and FB post 
 * Google MAPS API - locating pets and events 
 * Parse: storing info 
-
-Chat
+* Chat
 
 #### Views, View Controllers, and other Classes
 
@@ -66,77 +65,52 @@ Controllers
 
 **_controllers_**
 
-LoginViewController
-
-FeedsViewController
-
-PostDetailsViewController
-
-UserInfoViewController
-
-PostIndexViewController
-
-EditPostViewController
-
-CreatePostViewController 
-
-ImageCaptureViewController
-
-GetPetNameViewController
-
-GetPetDescViewControler
+* LoginViewController
+* FeedsViewController
+* PostDetailsViewController
+* UserInfoViewController
+* PostIndexViewController
+* EditPostViewController
+* CreatePostViewController 
+* ImageCaptureViewController
+* GetPetNameViewController
+* GetPetDescViewControler
 
 **_Helpers_**
-
-ErrorHandling
-
-ParseHelper 
-
-ParseLoginHelper
+* ErrorHandling
+* ParseHelper 
+* ParseLoginHelper
 
 **_Views_**
-
-postTableViewCell 
+* postTableViewCell 
 
 **_Models_**
-
-Post
+* Post
 
 ### MVP Milestones
 
 #### Week 1 - ending 8 July
 **_planing your app_**
-
-Wireframes
-
-Interface builder
+* Wireframes
+* Interface builder
 
 #### Week 2 - ending 15 July
 **_finishing a usable build_**
-
-Datamodelling 
-
-Parse setup 
-
-Screen transitions 
+* Datamodelling 
+* Parse setup 
+* Screen transitions 
 
 #### Week 3 - ending 22 July
 **_link to backend_**
-
-CRUD profile 
-
-CRUD post
-
-Display profile, post, post info 
+* CRUD profile 
+* CRUD post
+* Display profile, post, post info 
 
 #### Week 4  - ending 29 July 
 **_test, refine, test_**
-
-test, test, test 
-
-refine features
-
-test, test, test
+* test, test, test 
+* refine features
+* test, test, test
 
 [Back to top ^](#)
 
