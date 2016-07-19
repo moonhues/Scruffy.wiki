@@ -52,11 +52,9 @@ Tom would like to adopt a dog. He opens up Scruffy and browses the pictures of d
 11. Logout 
 
 #### External services
-Facebook SDK: Login and FB post 
-
-Google MAPS API - locating pets and events 
-
-Parse: storing info 
+* Facebook SDK: Login and FB post 
+* Google MAPS API - locating pets and events 
+* Parse: storing info 
 
 Chat
 
@@ -67,7 +65,6 @@ Chat
 Controllers 
 
 **_controllers_**
-=================
 
 LoginViewController
 
@@ -98,12 +95,10 @@ ParseHelper
 ParseLoginHelper
 
 **_Views_**
-===========
 
 postTableViewCell 
 
 **_Models_**
-============
 
 Post
 
